@@ -1,0 +1,1 @@
+[Link](https://trello.com/invite/b/bjsoEzkt/ATTIb7f446943d99793a560214804e3a389953F22841/αδοψε-2024-project)
