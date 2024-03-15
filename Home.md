@@ -1,1 +1,1 @@
-Welcome to the ADOPSE_APP wiki!
+*[Team](https://github.com/DimitrisGiouv/ADOPSE_APP.wiki.git)
