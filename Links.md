@@ -1,4 +1,3 @@
-* [Teams](https://docs.google.com/spreadsheets/d/1KUr3LHwRsYlWWqsi9cPb7FsrRnQ5WG6AyFb6k9b9zns/edit?usp=sharing)
 * [Er Diagram](https://dbdiagram.io/d/ADOPSE-er-diagram-65eae2a5b1f3d4062c718e95)
 * [2023 Web](https://adopse.thankarezos.com)
 * [2023 GitHub](https://github.com/CelaniDe/Educator)
