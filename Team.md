@@ -8,7 +8,7 @@
 * Γιωργος Σεραφειμ Μελας | giorgosmelas2002@gmail.com | Developer
 * Λεωνίδας Καραγιάννης | leonidaskaragiannis7@gmail.com | Developer
 
-## [Web Team]
+## Web Team
 * Αλεξίου Φώτιος | fotis.alexiou002@gmail.com | Program Manager
 * Αναστάσιος Καραμανιάν | anastasiskaramanian@gmail.com | Developer
 * Ιωάννης Μαλακόζης | malakozis1809@gmail.com | Developer
