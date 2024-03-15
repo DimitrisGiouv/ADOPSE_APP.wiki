@@ -5,4 +5,4 @@
 * [Meeting Logs](https://docs.google.com/document/d/1S5ZU4YFe08r1LzDNsDJVFY9lE7wCrPFc9GDWtJQ5RWk/edit?usp=sharing)
 * [Task](https://docs.google.com/spreadsheets/d/1DA_aLVsmpUR_lMjvIH0oUEYLvfcCvG6j37yzm9O4z5w/edit?usp=sharing)
 * [Project management application (Trello)](https://trello.com/invite/b/bjsoEzkt/ATTIb7f446943d99793a560214804e3a389953F22841/αδοψε-2024-project)
-* [Design Tool(Figma)()
+* [Design Tool(Figma)(www.google.com)
