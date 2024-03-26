@@ -29,6 +29,8 @@
 
 **ΜΕ ΑΥΤΟ ΤΟ LINK ΜΠΟΡΕΙΤΕ ΝΑ ΕΠΕΞΕΡΓΑΤΕΙΤΕ ΤΟ DEISNG**
 
+_Σημείωση με ctrl + ροδελα κανεις zoom για να δειτε καλυτερα το design_
+
 [FIGMA](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=0%3A1&mode=design&t=wgZSiHG5AJX7srh7-1)
 
 Στις επόμενες ήμερες θα ανέβουν και τα υπόλοιπα layouts το link θα παραμείνει το ίδιο
