@@ -44,4 +44,5 @@ _Σημείωση με ctrl + ροδελα κάνετε zoom για να δεί�
 
 2024-2025
 
+Extracted Zip With Buttons and layout
 [DESIGN.zip](https://github.com/DimitrisGiouv/ADOPSE_APP/files/14936835/DESIGN.zip)
