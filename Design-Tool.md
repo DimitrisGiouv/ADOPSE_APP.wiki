@@ -38,7 +38,7 @@
 
 _Σημείωση με ctrl + ροδελα κάνετε zoom για να δείτε καλύτερα το design_
 
-[FIGMA](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=0%3A1&mode=design&t=wgZSiHG5AJX7srh7-1)
+[FIGMA](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=96%3A25&mode=design&t=az98i5fzpyYTi3W2-1)
 
 Στις επόμενες ήμερες θα ανέβουν και τα υπόλοιπα layouts το link θα παραμείνει το ίδιο
 
