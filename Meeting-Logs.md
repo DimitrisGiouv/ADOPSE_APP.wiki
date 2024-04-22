@@ -26,9 +26,9 @@ Meeting 3)									        20/3/2024
 * * Register page
 * Ανάθεση τον πρώτον task
 * * Front-End
-* * * Home page
-* * * Login page
-* * * Register page
+ * Home page
+ * Login page
+ * Register page
 
 [Figma Link](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=103-842&mode=design)
 
