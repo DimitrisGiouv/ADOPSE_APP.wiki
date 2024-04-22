@@ -26,14 +26,13 @@ Meeting 3)									        20/3/2024
 * * Register page
 * Ανάθεση τον πρώτον task
 * * Front-End
- * Home page
- * Login page
- * Register page
+* * * Home page
+* * * Login page
+* * * Register page
 
 [Figma Link](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=103-842&mode=design)
 
 Meeting 4) 								         23/4/2024							
-
 * Προσπάθεια επίλυσης προβλημάτων
 * * Κατά την δημιουργία του app εμφανίσει error στο path
 * * Error στα αρχεία gradle κατά την δημιουργία του app
@@ -42,44 +41,44 @@ Meeting 4) 								         23/4/2024
 
 Meeting 5)									        28/3/2024
 * Παρουσίαση του app και καταγραφή αλλαγών στο design
-* * Παρουσιάσει layouts στο Figma
-* Modules page
-* Student Profile page
-* two layouts to view the recommended modules in home page
-Ανάθεση task
-Front-End
-Modules page
-Student Profile page
-two layouts to view the recommended modules in home page
-Έναρξη δοκιμών τον API requests
+* Παρουσιάσει layouts στο Figma
+* * Modules page
+* * Student Profile page
+* * two layouts to view the recommended modules in home page
+* Ανάθεση task
+* * Front-End
+* * * Modules page
+* * * Student Profile page
+* * * two layouts to view the recommended modules in home page
+* Έναρξη δοκιμών τον API requests
 
-Meeting 6)									         5/4/2024
-Παρουσίαση του app
-Παρουσιάσει layouts στο Figma
-Profile page
-Navigation page
-Modules Profile page
-Ανάθεση task
-Front-End
-Profile page
-Navigation page
-Modules Profile page
-Back-End
-Login page
-Register page
-Home page
-Modules page
-Search
-Αλλαγή τον priority κομβικών task σε high για την προετοιμασία του πρώτου παραδοτέου
+* Meeting 6)									         5/4/2024
+* Παρουσίαση του app
+* Παρουσιάσει layouts στο Figma
+* * Profile page
+* * Navigation page
+* * Modules Profile page
+* Ανάθεση task
+* * Front-End
+* * * Profile page
+* * * Navigation page
+* * * Modules Profile page
+* * Back-End
+* * * Login page
+* * * Register page
+* * * Home page
+* * * Modules page
+* * * Search
+* Αλλαγή τον priority κομβικών task σε high για την προετοιμασία του πρώτου παραδοτέου
 
 Meeting 7)									         16/4/2024
-Ενημέρωση για την αποχωρίσω του Dev sys/ops
-Ο Dev sys/ops του web μας ενημέρωσε για την ανάθεση του και στην ομάδα του android
-Παρουσίαση απο τον Dev sys/ops την διαδικασία εγκατάστασης της τοπικής βάσης δεδομένον
-Επιλύσει αποριών  
+* Ενημέρωση για την αποχώρηση του Dev sys/ops
+* Ο Dev sys/ops του web εντάχθηκε και στην ομάδα του android
+* Παρουσίαση απο τον Dev sys/ops την διαδικασία εγκατάστασης της τοπικής βάσης δεδομένον
+* Επιλύσει αποριών  
 
 Meeting 8)									        22/4/2024
-Αξιολόγηση και καταγραφή διορθώσεων για άμεσες αλλαγές πριν την παρουσίαση του πρώτου παραδοτέου
-Συζήτηση και καταγραφή για αξιολόγηση νέων μηχανισμών για το τελικό version
-Αλλαγη εμφανισεις modules
-Νέα καρτέλα ρύθμισης
+* Αξιολόγηση και καταγραφή διορθώσεων για άμεσες αλλαγές πριν την παρουσίαση του πρώτου παραδοτέου
+* Συζήτηση και καταγραφή για αξιολόγηση νέων μηχανισμών για το τελικό version
+* Αλλαγη εμφανισεις τον modules
+* Νέα καρτέλα ρύθμισης
