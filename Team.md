@@ -1,5 +1,5 @@
 ## Android Team
-* Δημητρής Γιουβανάκης | dimitris121997@gmail.com | Program Manager / Back-end / Front-end Developer & Testing
+* Δημητρής Γιουβανάκης | dimitris121997@gmail.com | Program Manager / Back-end / Front-end & Testing
 * Νικόλας Ιωακειμίδης | it185351@it.teithe.gr | Dev-Sys/Ops
 * Μαριάννα Βουράκη | mariannavourakii@gmail.com | User eXperience Design & Testing
 * ΝΤΕΑΝ ΓΙΟΑΝΙΔΙ | deanj.contact@gmail.com | front-end Developer
