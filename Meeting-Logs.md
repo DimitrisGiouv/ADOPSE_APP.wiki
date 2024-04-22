@@ -15,7 +15,7 @@ Meeting 2									         16/3/2024
 * Main branche: release version
 * Beta branche: devs version
 
-[Trello](https://trello.com/b/bjsoEzkt/%CE%B1%CE%B4%CE%BF%CF%88%CE%B5-2024-project)
+[Trello Link](https://trello.com/b/bjsoEzkt/%CE%B1%CE%B4%CE%BF%CF%88%CE%B5-2024-project)
 
 Meeting 3)									        20/3/2024
 * Σύνδεση του Github με το android studio
@@ -30,7 +30,7 @@ Meeting 3)									        20/3/2024
 * * * Login page
 * * * Register page
 
-[Trello Link](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=103-842&mode=design)
+[Figma Link](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=0%3A1&mode=design&t=rfPoZ79Wg1iJBUQL-1)
 
 Meeting 4) 								         23/4/2024							
 * Προσπάθεια επίλυσης προβλημάτων
