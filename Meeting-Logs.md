@@ -25,19 +25,20 @@ Meeting 3)									        20/3/2024
 * * Login page
 * * Register page
 * Ανάθεση τον πρώτον task
-* Front-End
-* Home page
-* Login page
-* Register page
+* * Front-End
+* * Home page
+* * Login page
+* * Register page
+
 [Figma Link](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=103-842&mode=design)
 
 Meeting 4) 								         23/4/2024							
 
-Προσπάθεια επίλυσης προβλημάτων
-Κατά την δημιουργία του app εμφανίσει error στο path
-Error στα αρχεία gradle κατά την δημιουργία του app
-Error στο sync gradle του προτζεκτ
-Αδυναμία ενημέρωσης του πρότζεκτ με την λειτουργία pull
+* Προσπάθεια επίλυσης προβλημάτων
+* * Κατά την δημιουργία του app εμφανίσει error στο path
+* * Error στα αρχεία gradle κατά την δημιουργία του app
+* * Error στο sync gradle του προτζεκτ
+* * Αδυναμία ενημέρωσης του πρότζεκτ με την λειτουργία pull
 
 Meeting 5)									        28/3/2024
 Παρουσίαση του app και καταγραφή αλλαγών στο design
