@@ -105,6 +105,6 @@ Meeting 8)									        22/4/2024
 * * Δυνατότητα προθήκης μαθημάτων στα my favorite
 * * Αντικατάσταση catigory από το παράθυρο profile με το my favorite
 * * Δημιουργία κλάσεις για το API
-* * Συνάρτηση για την εμφανίσεις modules στο Recommended
+* * Αλγόριθμος για την εμφανίσει των modules στα Recommended
 
 
