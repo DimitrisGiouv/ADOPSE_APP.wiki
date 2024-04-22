@@ -18,17 +18,17 @@ Meeting 2									         16/3/2024
 [Trello](https://trello.com/b/bjsoEzkt/%CE%B1%CE%B4%CE%BF%CF%88%CE%B5-2024-project)
 
 Meeting 3)									        20/3/2024
-Σύνδεση του Github με το android studio
-Δημιουργία τον πρώτον αρχείον του app και σύγχρονος παρουσίαση βασικών λειτουργιών του android studio
-Παρουσιάσει τον πρώτον layouts με την βοήθειά του Figma
-Home page
-Login page
-Register page
-Ανάθεση τον πρώτον task
-Front-End
-Home page
-Login page
-Register page
+* Σύνδεση του Github με το android studio
+* Δημιουργία τον πρώτον αρχείον του app και σύγχρονος παρουσίαση βασικών λειτουργιών του android studio
+* Παρουσιάσει τον πρώτον layouts με την βοήθειά του Figma
+* * Home page
+* * Login page
+* * Register page
+* Ανάθεση τον πρώτον task
+* Front-End
+* Home page
+* Login page
+* Register page
 [Figma Link](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=103-842&mode=design)
 
 Meeting 4) 								         23/4/2024							
