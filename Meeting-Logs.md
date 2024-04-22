@@ -8,14 +8,14 @@ Meeting 1                                                                   			 
 * Δημιουργία server στο discord και πρόσκλησή τον μελών
 
 Meeting 2									         16/3/2024
-Σύλλογοι ιδεών και αξιολόγησης τους
-Δημιουργία board στο Trello για την αναθέσει τον task και αποστολή προσκλήσεων στα μέλη της ομάδας
-Δημιουργία Github Repository και αποστολή προσκλήσεων στα μέλη της ομάδας
-Συζήτηση για τον τρόπο διαχείρισης του repository
-Main branche: release version
-Beta branche: devs version
-[GitHub Repository Link](https://github.com/DimitrisGiouv/ADOPSE_APP)
-[Trello Link](https://trello.com/b/bjsoEzkt/%CE%B1%CE%B4%CE%BF%CF%88%CE%B5-2024-project)
+* Σύλλογοι ιδεών και αξιολόγησης τους
+* Δημιουργία board στο Trello για την αναθέσει τον task και αποστολή προσκλήσεων στα μέλη της ομάδας
+* Δημιουργία Github Repository και αποστολή προσκλήσεων στα μέλη της ομάδας
+* Συζήτηση για τον τρόπο διαχείρισης του repository
+* Main branche: release version
+* Beta branche: devs version
+
+[Trello](https://trello.com/b/bjsoEzkt/%CE%B1%CE%B4%CE%BF%CF%88%CE%B5-2024-project)
 
 Meeting 3)									        20/3/2024
 Σύνδεση του Github με το android studio
