@@ -6,3 +6,4 @@
 * ###  [Project management application (Trello)](https://github.com/DimitrisGiouv/ADOPSE_APP/wiki/Trello)
 * ###  [Design Tool (Figma)](https://github.com/DimitrisGiouv/ADOPSE_APP/wiki/Design-Tool)
 ![icons8-team-24](https://github.com/DimitrisGiouv/ADOPSE_APP/assets/93935808/0798e776-954c-4f44-ac58-96cb0f5edd90)
+![icons8-team-24](https://github.com/DimitrisGiouv/ADOPSE_APP/assets/93935808/9f2bbe53-d767-412b-a978-83fb49c888ea)
