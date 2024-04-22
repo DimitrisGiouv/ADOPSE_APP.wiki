@@ -1,6 +1,6 @@
 ## Android Team
 * Δημητρής Γιουβανάκης | dimitris121997@gmail.com | Program Manager
-* Δημήτριος Νιτσολας | jnitsolasss@gmail.com | Dev-Sys/Ops
+* Νικόλας Ιωακειμίδης | it185351@it.teithe.gr | Dev-Sys/Ops
 * Μαριάννα Βουράκη | mariannavourakii@gmail.com | User eXperience Design & Testing
 * ΝΤΕΑΝ ΓΙΟΑΝΙΔΙ | deanj.contact@gmail.com | Developer
 * Σωκράτης Σεϊτανίδης | SeitanidisSokratis@gmail.com | Backend Developer
