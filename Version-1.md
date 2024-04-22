@@ -1,4 +1,3 @@
-# V1
 
 [DBML in dbdiagramIO_v1_1.txt](https://github.com/DimitrisGiouv/ADOPSE_APP/files/15068076/DBML.in.dbdiagramIO_v1_1.txt) <br>
 [er_details_v1_1.pdf](https://github.com/DimitrisGiouv/ADOPSE_APP/files/15068079/er_details_v1_1.pdf) <br>
