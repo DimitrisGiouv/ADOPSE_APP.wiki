@@ -1,4 +1,4 @@
-[Link](https://docs.google.com/document/d/1S5ZU4YFe08r1LzDNsDJVFY9lE7wCrPFc9GDWtJQ5RWk/edit?usp=sharing)
+[Docs Link](https://docs.google.com/document/d/1S5ZU4YFe08r1LzDNsDJVFY9lE7wCrPFc9GDWtJQ5RWk/edit?usp=sharing)
 
 Meeting 1                                                                   			 9/3/2024
 * Γνωριμία της ομάδας
