@@ -1,4 +1,4 @@
-## Dbml κώδικας V2
+# Dbml κώδικας V2
 
 // Use DBML to define your database structure
 // Docs: https://dbml.dbdiagram.io/docs
