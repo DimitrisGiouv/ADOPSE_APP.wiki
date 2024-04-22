@@ -52,7 +52,7 @@ Meeting 5)									        28/3/2024
 * * * two layouts to view the recommended modules in home page
 * Έναρξη δοκιμών τον API requests
 
-* Meeting 6)									         5/4/2024
+Meeting 6)									         5/4/2024
 * Παρουσίαση του app
 * Παρουσιάσει layouts στο Figma
 * * Profile page
