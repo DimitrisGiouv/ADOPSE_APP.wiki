@@ -1,1 +1,84 @@
 [Link](https://docs.google.com/document/d/1S5ZU4YFe08r1LzDNsDJVFY9lE7wCrPFc9GDWtJQ5RWk/edit?usp=sharing)
+
+Meeting 1                                                                   			 9/3/2024
+Γνωριμία της ομάδας
+Συζήτηση για της δεξιότητες του κάθε μέλους
+Αναθέσει ρολού στα μέλη
+Μετά από την συζήτηση τον devs καθοριστικέ πως το app θα δημιουργηθεί στο android studio και με γλωσσά προγραμματισμού Kotlin
+Δημιουργία server στο discord και πρόσκλησή τον μελών
+
+Meeting 2									         16/3/2024
+Σύλλογοι ιδεών και αξιολόγησης τους
+Δημιουργία board στο Trello για την αναθέσει τον task και αποστολή προσκλήσεων στα μέλη της ομάδας
+Δημιουργία Github Repository και αποστολή προσκλήσεων στα μέλη της ομάδας
+Συζήτηση για τον τρόπο διαχείρισης του repository
+Main branche: release version
+Beta branche: devs version
+[GitHub Repository Link](https://github.com/DimitrisGiouv/ADOPSE_APP)
+[Trello Link](https://trello.com/b/bjsoEzkt/%CE%B1%CE%B4%CE%BF%CF%88%CE%B5-2024-project)
+
+Meeting 3)									        20/3/2024
+Σύνδεση του Github με το android studio
+Δημιουργία τον πρώτον αρχείον του app και σύγχρονος παρουσίαση βασικών λειτουργιών του android studio
+Παρουσιάσει τον πρώτον layouts με την βοήθειά του Figma
+Home page
+Login page
+Register page
+Ανάθεση τον πρώτον task
+Front-End
+Home page
+Login page
+Register page
+[Figma Link](https://www.figma.com/file/xiU66JGOTVAY9fL5Yhd3RO/Untitled?type=design&node-id=103-842&mode=design)
+
+Meeting 4) 								         23/4/2024							
+
+Προσπάθεια επίλυσης προβλημάτων
+Κατά την δημιουργία του app εμφανίσει error στο path
+Error στα αρχεία gradle κατά την δημιουργία του app
+Error στο sync gradle του προτζεκτ
+Αδυναμία ενημέρωσης του πρότζεκτ με την λειτουργία pull
+
+Meeting 5)									        28/3/2024
+Παρουσίαση του app και καταγραφή αλλαγών στο design
+Παρουσιάσει layouts στο Figma
+Modules page
+Student Profile page
+two layouts to view the recommended modules in home page
+Ανάθεση task
+Front-End
+Modules page
+Student Profile page
+two layouts to view the recommended modules in home page
+Έναρξη δοκιμών τον API requests
+
+Meeting 6)									         5/4/2024
+Παρουσίαση του app
+Παρουσιάσει layouts στο Figma
+Profile page
+Navigation page
+Modules Profile page
+Ανάθεση task
+Front-End
+Profile page
+Navigation page
+Modules Profile page
+Back-End
+Login page
+Register page
+Home page
+Modules page
+Search
+Αλλαγή τον priority κομβικών task σε high για την προετοιμασία του πρώτου παραδοτέου
+
+Meeting 7)									         16/4/2024
+Ενημέρωση για την αποχωρίσω του Dev sys/ops
+Ο Dev sys/ops του web μας ενημέρωσε για την ανάθεση του και στην ομάδα του android
+Παρουσίαση απο τον Dev sys/ops την διαδικασία εγκατάστασης της τοπικής βάσης δεδομένον
+Επιλύσει αποριών  
+
+Meeting 8)									        22/4/2024
+Αξιολόγηση και καταγραφή διορθώσεων για άμεσες αλλαγές πριν την παρουσίαση του πρώτου παραδοτέου
+Συζήτηση και καταγραφή για αξιολόγηση νέων μηχανισμών για το τελικό version
+Αλλαγη εμφανισεις modules
+Νέα καρτέλα ρύθμισης
