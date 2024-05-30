@@ -1,0 +1,1 @@
+[ANDROID_EXECUTIVE_SUMMARY.pdf](https://github.com/DimitrisGiouv/ADOPSE_APP/files/15505941/ANDROID_EXECUTIVE_SUMMARY.pdf)
