@@ -3,5 +3,5 @@
 * [GitHub](https://github.com/CelaniDe/Educator)
 
 ## 2024-2025
-* [Website](www.google.com)
+* [Website][(www.google.com](https://github.com/fotis-alexiou/adopseWEB)
 * [GitHub](https://github.com/fotis-alexiou/adopseWEB)
